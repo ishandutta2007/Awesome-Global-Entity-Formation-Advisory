@@ -58,7 +58,7 @@ The global corporate secretarial and entity management services market is estima
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted descending by GitHub Stars_Count. Click any Stars_Badge to view the repository's stargazers.*
+*Sorted descending by GitHub_Stars_Count. Click any Stars_Badge to view the repository's stargazers.*
 
 - **[Odoo Community Edition](https://github.com/odoo/odoo)** <a href="https://github.com/odoo/odoo/stargazers"><img src="https://img.shields.io/github/stars/odoo/odoo?style=social&color=white" alt="GitHub_Stars" /></a>  
   Modular open-source business suite enabling parent-subsidiary entity management, consolidated multi-currency accounting, and corporate document archiving.
