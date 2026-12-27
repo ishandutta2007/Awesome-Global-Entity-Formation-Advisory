@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Deel Entity Setup and Consulting](https://deel.com)**  
-
-  End-to-end global entity establishment and local advisory service helping companies incorporate subsidiaries, register for local taxes, and manage ongoing statutory compliance in 100+ countries.
-
-
-
-- **[Stripe Atlas](https://stripe.com)**  
-
-  Startup incorporation platform enabling global founders to form a Delaware C-Corp or LLC online with automated EIN tax ID filing, stock issuance, and banking onboarding.
-
-
-
-- **[Firstbase](https://firstbase.io)**  
-
-  All-in-one company formation and back-office operations platform offering US entity incorporation, registered agent services, virtual mailrooms, and automated annual state filings.
-
-
-
-- **[Mosey](https://mosey.com)**  
-
-  Automated state and local business compliance platform streamlining foreign qualification registrations, payroll tax accounts, workers' compensation, and annual corporate reports.
-
-
-
-- **[Middesk](https://middesk.com)**  
-
-  Business identity verification and corporate registration platform automating Secretary of State filings, EIN verification, and multi-state tax registration workflows.
-
-
-
-- **[CorpNet](https://corpnet.com)**  
-
-  Business formation and corporate compliance service handling LLC/corporation filings, foreign qualifications, DBA registrations, and ongoing annual report reminders across all 50 US states.
-
-
-
-- **[Vistra](https://vistra.com)**  
-
-  Global corporate service provider and fund administrator delivering international entity incorporation, corporate secretarial services, domiciliation, and cross-border tax compliance.
-
-
-
-- **[TMF Group](https://tmf-group.com)**  
-
-  Multinational corporate governance and entity management provider assisting enterprises with subsidiary setup, local directorship, statutory bookkeeping, and regulatory filings across 85+ jurisdictions.
-
-
-
-- **[Velocity Global (Pebl)](https://velocityglobal.com)**  
-
-  Global expansion and workforce advisory platform supporting transition from Employer of Record (EOR) to owned local entities with country-specific legal and operational guidance.
-
-
-
-- **[Globalization Partners (G-P)](https://globalization-partners.com)**  
-
-  Global growth and entity advisory platform providing market-entry intelligence, cross-border legal/HR compliance guidance, and scalable international subsidiary infrastructure.
+| Platform | Description | Starting Pricing | Free Tier / Trial Limits |
+| --- | --- | --- | --- |
+| **[Deel Entity Setup and Consulting](https://deel.com)** | End-to-end global entity establishment and local advisory service helping companies incorporate subsidiaries, register for local taxes, and manage ongoing statutory compliance in 100+ countries. | Global Payroll from $29/employee/month (+ ~$1,000/entity setup); EOR from $599/employee/month; Entity Setup via custom quote | Deel HR free forever for basic HRIS/time-off (excludes entity setup & payroll); no time-bound free trial |
+| **[Stripe Atlas](https://stripe.com)** | Startup incorporation platform enabling global founders to form a Delaware C-Corp or LLC online with automated EIN tax ID filing, stock issuance, and banking onboarding. | $500 one-time setup fee (includes 1st year registered agent); $100/year thereafter | No free tier or free trial (includes ~$2,500 Stripe processing credits upon paid setup) |
+| **[Firstbase](https://firstbase.io)** | All-in-one company formation and back-office operations platform offering US entity incorporation, registered agent services, virtual mailrooms, and automated annual state filings. | Firstbase Start from $399 one-time (+ state fees); Firstbase One from $199/month (billed annually) | No free tier or free trial (7-day money-back guarantee on select formation packages) |
+| **[Mosey](https://mosey.com)** | Automated state and local business compliance platform streamlining foreign qualification registrations, payroll tax accounts, workers' compensation, and annual corporate reports. | Essential from $399/month (~$3,999/year); Standard from $999/month | No free tier or self-serve free trial (demo-led onboarding only) |
+| **[Middesk](https://middesk.com)** | Business identity verification and corporate registration platform automating Secretary of State filings, EIN verification, and multi-state tax registration workflows. | ~$2–$5/verification check (annual contracts from ~$10,000+/year) | No production free tier or free trial; free Sandbox API environment with mock data via demo |
+| **[CorpNet](https://corpnet.com)** | Business formation and corporate compliance service handling LLC/corporation filings, foreign qualifications, DBA registrations, and ongoing annual report reminders across all 50 US states. | Basic from $99 (+ state fees); Deluxe from $219 (+ state fees); Complete from $269 (+ state fees) | No free filing tier; Basic includes 60-day free Registered Agent trial; free compliance check & name search tools |
+| **[Vistra](https://vistra.com)** | Global corporate service provider and fund administrator delivering international entity incorporation, corporate secretarial services, domiciliation, and cross-border tax compliance. | UK electronic formation from £130 + VAT (with CoSec from £780 + VAT); global entities via custom quote | No free tier or free trial (paid engagement required) |
+| **[TMF Group](https://tmf-group.com)** | Multinational corporate governance and entity management provider assisting enterprises with subsidiary setup, local directorship, statutory bookkeeping, and regulatory filings across 85+ jurisdictions. | Modular one-time setup + annual maintenance fees (custom enterprise quote per jurisdiction) | No free tier or free trial (custom consultation required) |
+| **[Velocity Global (Pebl)](https://velocityglobal.com)** | Global expansion and workforce advisory platform supporting transition from Employer of Record (EOR) to owned local entities with country-specific legal and operational guidance. | EOR from $399/employee/month | No free tier or free trial (scheduled product demo only) |
+| **[Globalization Partners (G-P)](https://globalization-partners.com)** | Global growth and entity advisory platform providing market-entry intelligence, cross-border legal/HR compliance guidance, and scalable international subsidiary infrastructure. | EOR from $599/employee/month; Contractor from $39/month; G-P Gia from $450–$500/month | No free trial for EOR; 14-day free trial for G-P Gia (unlimited queries & AI compliance workflows) |
 
 
 
