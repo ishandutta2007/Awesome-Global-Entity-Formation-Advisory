@@ -58,42 +58,42 @@ The global corporate secretarial and entity management services market is estima
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted descending by GitHub star count. Click any star badge to view the repository's stargazers.*
+*Sorted descending by GitHub Stars_Count. Click any Stars_Badge to view the repository's stargazers.*
 
-- **[Odoo Community Edition](https://github.com/odoo/odoo)** <a href="https://github.com/odoo/odoo/stargazers"><img src="https://img.shields.io/github/stars/odoo/odoo?style=social&color=white" alt="GitHub stars" /></a>  
+- **[Odoo Community Edition](https://github.com/odoo/odoo)** <a href="https://github.com/odoo/odoo/stargazers"><img src="https://img.shields.io/github/stars/odoo/odoo?style=social&color=white" alt="GitHub_Stars" /></a>  
   Modular open-source business suite enabling parent-subsidiary entity management, consolidated multi-currency accounting, and corporate document archiving.
 
-- **[Paperless-ngx](https://github.com/paperless-ngx/paperless-ngx)** <a href="https://github.com/paperless-ngx/paperless-ngx/stargazers"><img src="https://img.shields.io/github/stars/paperless-ngx/paperless-ngx?style=social&color=white" alt="GitHub stars" /></a>  
+- **[Paperless-ngx](https://github.com/paperless-ngx/paperless-ngx)** <a href="https://github.com/paperless-ngx/paperless-ngx/stargazers"><img src="https://img.shields.io/github/stars/paperless-ngx/paperless-ngx?style=social&color=white" alt="GitHub_Stars" /></a>  
   Self-hosted open-source document management system with OCR and tagging for indexing certificates of incorporation, EIN letters, tax registrations, and apostilled records.
 
-- **[ERPNext (Frappe Multi-Company)](https://github.com/frappe/erpnext)** <a href="https://github.com/frappe/erpnext/stargazers"><img src="https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white" alt="GitHub stars" /></a>  
+- **[ERPNext (Frappe Multi-Company)](https://github.com/frappe/erpnext)** <a href="https://github.com/frappe/erpnext/stargazers"><img src="https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white" alt="GitHub_Stars" /></a>  
   Full-featured open-source ERP supporting hierarchical multi-entity corporate structures, inter-company accounting, regional tax templates, and statutory financial reporting.
 
-- **[DocuSeal](https://github.com/docusealco/docuseal)** <a href="https://github.com/docusealco/docuseal/stargazers"><img src="https://img.shields.io/github/stars/docusealco/docuseal?style=social&color=white" alt="GitHub stars" /></a>  
+- **[DocuSeal](https://github.com/docusealco/docuseal)** <a href="https://github.com/docusealco/docuseal/stargazers"><img src="https://img.shields.io/github/stars/docusealco/docuseal?style=social&color=white" alt="GitHub_Stars" /></a>  
   Self-hosted open-source document signing and fillable PDF workflow platform ideal for corporate secretarial packets, KYC forms, and regulatory declarations.
 
-- **[Documenso](https://github.com/documenso/documenso)** <a href="https://github.com/documenso/documenso/stargazers"><img src="https://img.shields.io/github/stars/documenso/documenso?style=social&color=white" alt="GitHub stars" /></a>  
+- **[Documenso](https://github.com/documenso/documenso)** <a href="https://github.com/documenso/documenso/stargazers"><img src="https://img.shields.io/github/stars/documenso/documenso?style=social&color=white" alt="GitHub_Stars" /></a>  
   Leading open-source DocuSign alternative for executing incorporation consent forms, board resolutions, founder stock purchase agreements, and director appointments.
 
-- **[Akaunting](https://github.com/akaunting/akaunting)** <a href="https://github.com/akaunting/akaunting/stargazers"><img src="https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white" alt="GitHub stars" /></a>  
+- **[Akaunting](https://github.com/akaunting/akaunting)** <a href="https://github.com/akaunting/akaunting/stargazers"><img src="https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white" alt="GitHub_Stars" /></a>  
   Free, open-source online accounting software supporting multi-company management, multi-currency invoicing, and tax compliance for newly formed entities.
 
-- **[Frappe HR](https://github.com/frappe/hrms)** <a href="https://github.com/frappe/hrms/stargazers"><img src="https://img.shields.io/github/stars/frappe/hrms?style=social&color=white" alt="GitHub stars" /></a>  
+- **[Frappe HR](https://github.com/frappe/hrms)** <a href="https://github.com/frappe/hrms/stargazers"><img src="https://img.shields.io/github/stars/frappe/hrms?style=social&color=white" alt="GitHub_Stars" /></a>  
   Open-source HR and payroll platform built on Frappe, supporting multi-company employee onboarding, statutory payroll compliance, and leave/expense management.
 
-- **[CISO Assistant (Intuitem)](https://github.com/intuitem/ciso-assistant-community)** <a href="https://github.com/intuitem/ciso-assistant-community/stargazers"><img src="https://img.shields.io/github/stars/intuitem/ciso-assistant-community?style=social&color=white" alt="GitHub stars" /></a>  
+- **[CISO Assistant (Intuitem)](https://github.com/intuitem/ciso-assistant-community)** <a href="https://github.com/intuitem/ciso-assistant-community/stargazers"><img src="https://img.shields.io/github/stars/intuitem/ciso-assistant-community?style=social&color=white" alt="GitHub_Stars" /></a>  
   Open-source GRC and compliance hub adaptable for tracking multi-jurisdictional corporate governance obligations, statutory deadlines, audit trails, and entity risk registers.
 
-- **[Bigcapital](https://github.com/bigcapitalhq/bigcapital)** <a href="https://github.com/bigcapitalhq/bigcapital/stargazers"><img src="https://img.shields.io/github/stars/bigcapitalhq/bigcapital?style=social&color=white" alt="GitHub stars" /></a>  
+- **[Bigcapital](https://github.com/bigcapitalhq/bigcapital)** <a href="https://github.com/bigcapitalhq/bigcapital/stargazers"><img src="https://img.shields.io/github/stars/bigcapitalhq/bigcapital?style=social&color=white" alt="GitHub_Stars" /></a>  
   Open-source financial accounting and reporting software designed for startups and SMBs to manage ledgers, taxes, and multi-entity financial statements.
 
-- **[Docassemble](https://github.com/jhpyle/docassemble)** <a href="https://github.com/jhpyle/docassemble/stargazers"><img src="https://img.shields.io/github/stars/jhpyle/docassemble?style=social&color=white" alt="GitHub stars" /></a>  
+- **[Docassemble](https://github.com/jhpyle/docassemble)** <a href="https://github.com/jhpyle/docassemble/stargazers"><img src="https://img.shields.io/github/stars/jhpyle/docassemble?style=social&color=white" alt="GitHub_Stars" /></a>  
   Open-source expert system for guided legal interviews and automated generation of incorporation articles, operating agreements, board resolutions, and statutory filings.
 
-- **[Open Cap Table Coalition (`Open-Cap-Format-OCF`)](https://github.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF)** <a href="https://github.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/stargazers"><img src="https://img.shields.io/github/stars/Open-Cap-Table-Coalition/Open-Cap-Format-OCF?style=social&color=white" alt="GitHub stars" /></a>  
+- **[Open Cap Table Coalition (`Open-Cap-Format-OCF`)](https://github.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF)** <a href="https://github.com/Open-Cap-Table-Coalition/Open-Cap-Format-OCF/stargazers"><img src="https://img.shields.io/github/stars/Open-Cap-Table-Coalition/Open-Cap-Format-OCF?style=social&color=white" alt="GitHub_Stars" /></a>  
   Industry-backed open-source data standard and JSON schema for modeling corporate entity ownership, equity classes, stock issuances, and vesting schedules across tools.
 
-- **[Common Form (`commonform`)](https://github.com/commonform/commonform)** <a href="https://github.com/commonform/commonform/stargazers"><img src="https://img.shields.io/github/stars/commonform/commonform?style=social&color=white" alt="GitHub stars" /></a>  
+- **[Common Form (`commonform`)](https://github.com/commonform/commonform)** <a href="https://github.com/commonform/commonform/stargazers"><img src="https://img.shields.io/github/stars/commonform/commonform?style=social&color=white" alt="GitHub_Stars" /></a>  
   Open-source legal document markup, versioning, and automated drafting toolkit used to build modular corporate formation templates, bylaws, and governance agreements.
 
 ---
